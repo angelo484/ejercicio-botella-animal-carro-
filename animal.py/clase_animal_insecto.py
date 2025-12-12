@@ -1,0 +1,12 @@
+from clase_animal import insecto
+print("insecto")
+obj_animal=insecto("escarabajo","1 año","bosque","frutas","10 cm","negro ")
+obj_animal.moverse()
+obj_animal.comunicacion()
+obj_animal.reproduccion()
+obj_animal.alimentarse()
+obj_animal.adaptacion()
+obj_animal.instintos()
+obj_animal.descanso()
+obj_animal.sueño()
+obj_animal.interaccion_social()

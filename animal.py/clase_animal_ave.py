@@ -1,0 +1,12 @@
+from clase_animal import ave
+print("ave")
+obj_animal=ave("pato","5 años","lago","omnivoro","40 cm","verde")
+obj_animal.moverse()
+obj_animal.comunicacion()
+obj_animal.reproduccion()
+obj_animal.alimentarse()
+obj_animal.adaptacion()
+obj_animal.instintos()
+obj_animal.descanso()
+obj_animal.sueño()
+obj_animal.interaccion_social()
